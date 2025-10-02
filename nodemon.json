@@ -1,0 +1,16 @@
+{
+  "watch": [
+    "src",
+    "handler.ts"
+  ],
+  "ext": "ts,json,yml",
+  "ignore": [
+    "dist"
+  ],
+  "exec": "npm run offline",
+  "env": {
+    "NODE_ENV": "development",
+    "REDIS_HOST": "127.0.0.1",
+    "REDIS_PORT": "6379"
+  }
+}
